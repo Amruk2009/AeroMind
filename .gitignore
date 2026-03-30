@@ -1,0 +1,21 @@
+# Build output
+build/
+dist/
+*.spec
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Personal data (never upload)
+data/chats/
+data/profiles/
+data/settings.json
+
+# Model files (too large for GitHub)
+*.gguf
+
+# Windows junk
+Thumbs.db
+desktop.ini

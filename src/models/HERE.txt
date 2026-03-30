@@ -1,0 +1,7 @@
+put the model in this folder
+
+mistral-7b-instruct-v0.3.Q4_K_M.gguf
+
+WEBSITE
+https://huggingface.co/jfer1015/Mistral-7B-Instruct-v0.3-Q4_K_M-GGUF/tree/main
+
